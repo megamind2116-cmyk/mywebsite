@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment Details â€“ UKSIMDEALS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="site-header__bar">
+      <div class="site-header__inner">
+        <a href="index.html" class="site-logo" aria-label="UK SIM Deal â€“ Home">
+          <img src="images/logo.jpeg" alt="UK SIM Deal" class="site-logo__img" width="1080" height="269" />
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="index.html" class="site-nav__link">Home</a>
+          <div class="site-nav__dropdown">
+            <button type="button" class="site-nav__link site-nav__dropdown-toggle" aria-expanded="false" aria-haspopup="true" id="contract-plan-toggle">
+              Contract Plan
+              <span class="site-nav__chevron" aria-hidden="true"></span>
+            </button>
+            <ul class="site-nav__menu" aria-labelledby="contract-plan-toggle">
+              <li><a href="phone-sim-contract.html">Switch Current Phone &amp; SIM Contract</a></li>
+              <li><a href="sim-current-contract.html">Switch Current SIM Contract</a></li>
+              <li><a href="pay-as-you-go-contract.html">Switch Current Pay As You Go to Contract</a></li>
+              <li><a href="brand-new-sim.html">New SIM Contract</a></li>
+            </ul>
+          </div>
+          <a href="network-providers.html" class="site-nav__link">UK Network Providers</a>
+          <a href="switch-save.html" class="site-nav__cta">Switch &amp; Save</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="order-page order-page--payment-blue">
+    <div class="order-page__hero order-page__hero--blue">
+      <div class="order-page__hero-inner">
+        <p class="order-page__plan-badge order-page__plan-badge--blue order-page__plan-badge--animated">Pay As You Go to Contract</p>
+        <h1>Payment Details</h1>
+      </div>
+    </div>
+
+    <div class="order-page__content">
+      <div class="payment-secure-banner payment-secure-banner--blue" role="note">
+        <div class="payment-secure-banner__icon-wrap payment-secure-banner__icon-wrap--blue" aria-hidden="true">
+          <svg class="payment-secure-banner__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.35V22h0c4.5-1.2 8-6.1 8-11.35V6l-8-4z" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/>
+            <path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="payment-secure-banner__content">
+          <p class="payment-secure-banner__eyebrow payment-secure-banner__eyebrow--blue">Secure payment</p>
+          <p class="payment-secure-banner__title">Post-trial billing</p>
+          <p class="payment-secure-banner__text">Your card will be charged after the 3-month free period</p>
+          <div class="payment-secure-banner__price payment-secure-banner__price--blue">
+            <span class="payment-secure-banner__amount">&pound;10</span>
+            <span class="payment-secure-banner__per">/month</span>
+          </div>
+        </div>
+      </div>
+
+      <form class="order-form payment-form payment-form--gateway" action="#" method="post" novalidate data-flow="payment" data-plan="payg" data-name-key="uksimz_payg_full_name" data-contract-url="pay-as-you-go-contract.html">
+        <div class="payment-gateway-strip" aria-label="Secure checkout">
+          <div class="payment-gateway-strip__secure">
+            <svg class="payment-gateway-strip__lock" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="5" y="11" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.75"/>
+              <path d="M8 11V8a4 4 0 018 0v3" stroke="currentColor" stroke-width="1.75"/>
+              <circle cx="12" cy="16" r="1.25" fill="currentColor"/>
+            </svg>
+            <p class="payment-gateway-strip__title">Secure Checkout</p>
+          </div>
+        </div>
+
+        <fieldset class="order-form__section" aria-label="Card payment">
+          <div class="order-form__field">
+            <label for="cardholder-name">Cardholder Name</label>
+            <input type="text" id="cardholder-name" name="cardholder_name" placeholder="John Doe" required autocomplete="cc-name">
+            <p class="order-form__hint" id="cardholder-hint">Must match the full name entered above.</p>
+          </div>
+
+          <div class="order-form__field">
+            <label for="card-number">Card Number</label>
+            <input type="text" id="card-number" name="card_number" placeholder="1234 5678 9012 3456" required autocomplete="cc-number" inputmode="numeric" maxlength="19">
+          </div>
+
+          <div class="payment-form__row">
+            <div class="order-form__field">
+              <label for="expiry-date">Expiry Date</label>
+              <input type="text" id="expiry-date" name="expiry_date" placeholder="MM/YY" required autocomplete="cc-exp" inputmode="numeric" maxlength="5">
+            </div>
+            <div class="order-form__field">
+              <label for="cvv">CVV</label>
+              <input type="text" id="cvv" name="cvv" placeholder="123" required autocomplete="cc-csc" inputmode="numeric" maxlength="4">
+            </div>
+          </div>
+
+          <div class="order-form__field order-form__field--checkbox">
+            <label class="payment-form__checkbox-label payment-form__checkbox-label--blue">
+              <input type="checkbox" id="payment-agree" name="payment_agree" required>
+              <span>I agree to be charged &pound;10 per month via direct debit after the 3-month free trial period ends.</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="payment-secure-panel">
+          <div class="order-form__actions payment-secure-panel__actions">
+            <button type="submit" class="order-form__submit order-form__submit--blue" disabled>Save Payment Method</button>
+          </div>
+          <img
+            class="payment-secure-panel__img"
+            src="images/secure-payment.png"
+            width="800"
+            height="420"
+            alt="Secure payment â€“ Visa, Mastercard, Maestro and American Express accepted. Your payment is safe, secure and encrypted."
+            loading="lazy"
+            decoding="async"
+          >
+          <p class="payment-gateway-footer__note">Powered by secure UK payment processing. Your card details are never stored on our servers.</p>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <section class="footer-highlights">
+    <div class="footer-highlights__inner">
+      <div class="highlight">
+        <div class="highlight__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 3v4M16 3v4M4 10h16" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <p><strong>3 MONTHS UNLIMITED CALLS, TEXT &amp; DATA</strong><br>On all contracts when switched at UK Sim Deals</p>
+      </div>
+      <div class="highlight">
+        <div class="highlight__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10l-1 10H8L7 7z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 7V5a3 3 0 016 0v2" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <p><strong>NO HIDDEN COSTS</strong><br>No surprises, just honest deals</p>
+      </div>
+      <div class="highlight">
+        <div class="highlight__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="10" width="12" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10V8a4 4 0 018 0v2" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <p><strong>18 MONTHS MINIMUM CONTRACT</strong><br>On all SIM contracts</p>
+      </div>
+      <div class="highlight">
+        <div class="highlight__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v3a2 2 0 002 2h1l2-4H9l3-8a4 4 0 014 4v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </div>
+        <p><strong>UK BASED SUPPORT</strong><br>We're here to help when you need us</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p class="site-footer__brand">&copy; 2026 UKSIMDEAL. All rights reserved.</p>
+      <p class="site-footer__tagline">UK mobile contract switching &amp; SIM deals</p>
+      <nav class="site-footer__nav" aria-label="Legal information">
+        <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+        <span class="site-footer__sep" aria-hidden="true">&middot;</span>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var dropdown = document.querySelector('.site-nav__dropdown');
+      var toggle = document.querySelector('.site-nav__dropdown-toggle');
+      if (dropdown && toggle) {
+        toggle.addEventListener('click', function (e) {
+          e.stopPropagation();
+          var open = dropdown.classList.toggle('is-open');
+          toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        document.addEventListener('click', function () {
+          dropdown.classList.remove('is-open');
+          toggle.setAttribute('aria-expanded', 'false');
+        });
+        dropdown.querySelectorAll('.site-nav__menu a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            dropdown.classList.remove('is-open');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') {
+            dropdown.classList.remove('is-open');
+            toggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+    })();
+  </script>
+  <script src="form-flow.js?v=4"></script>
+</body>
+</html>

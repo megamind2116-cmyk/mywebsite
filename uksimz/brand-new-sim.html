@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complete Your SIM Card Order â€“ UKSIMDEALS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="site-header__bar">
+      <div class="site-header__inner">
+        <a href="index.html" class="site-logo" aria-label="UK SIM Deal â€“ Home">
+          <img src="images/logo.jpeg" alt="UK SIM Deal" class="site-logo__img" width="1080" height="269" />
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="index.html" class="site-nav__link">Home</a>
+          <div class="site-nav__dropdown">
+            <button type="button" class="site-nav__link site-nav__dropdown-toggle" aria-expanded="false" aria-haspopup="true" id="contract-plan-toggle">
+              Contract Plan
+              <span class="site-nav__chevron" aria-hidden="true"></span>
+            </button>
+            <ul class="site-nav__menu" aria-labelledby="contract-plan-toggle">
+              <li><a href="phone-sim-contract.html">Switch Current Phone &amp; SIM Contract</a></li>
+              <li><a href="sim-current-contract.html">Switch Current SIM Contract</a></li>
+              <li><a href="pay-as-you-go-contract.html">Switch Current Pay As You Go to Contract</a></li>
+              <li><a href="brand-new-sim.html">New SIM Contract</a></li>
+            </ul>
+          </div>
+          <a href="network-providers.html" class="site-nav__link">UK Network Providers</a>
+          <a href="switch-save.html" class="site-nav__cta">Switch &amp; Save</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="order-page order-page--blue-form">
+    <div class="order-page__hero order-page__hero--blue">
+      <div class="order-page__hero-inner">
+        <p class="order-page__plan-badge order-page__plan-badge--blue order-page__plan-badge--animated">New SIM Contract</p>
+        <h1>Complete Your SIM Card Order</h1>
+      </div>
+    </div>
+
+    <div class="order-page__content">
+      <p class="order-page__lead">Please provide your details below to complete your order. This information helps us process your SIM card activation and ensure smooth delivery to your address.</p>
+
+      <div class="order-page__terms order-page__terms--blue" role="note">
+        <h2>Contract Terms</h2>
+        <p>Your SIM card includes unlimited calls, texts, and data for the first <strong>3 months absolutely free</strong>. After the 3-month free period, you will be charged <strong>&pound;10 per month</strong> on a <strong>minimum 18-month</strong> term. You can cancel your SIM plan anytime after the 18-month minimum term with 30 days&rsquo; notice.</p>
+      </div>
+
+      <form class="order-form" action="#" method="post" novalidate data-flow="contract" data-plan="new-sim" data-payment-url="brand-new-sim-payment.html" data-name-key="uksimz_brand_new_full_name">
+        <fieldset class="order-form__section">
+          <legend class="order-form__legend">Your details</legend>
+
+          <div class="order-form__field">
+            <label for="full-name">Full name</label>
+            <input type="text" id="full-name" name="full_name" required autocomplete="name">
+          </div>
+
+          <div class="order-form__field">
+            <label for="address">Address</label>
+            <textarea id="address" name="address" rows="3" required autocomplete="street-address"></textarea>
+          </div>
+
+          <div class="order-form__field">
+            <label for="postcode">Post code</label>
+            <input type="text" id="postcode" name="postcode" required autocomplete="postal-code">
+          </div>
+
+          <div class="order-form__field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+          </div>
+        </fieldset>
+
+        <fieldset class="order-form__section">
+          <legend class="order-form__legend">SIM &amp; network</legend>
+
+          <div class="order-form__field">
+            <label for="sim-provider">Choose SIM Card Provider</label>
+            <select id="sim-provider" name="sim_provider" required>
+              <option value="" disabled selected>Select your preferred SIM card provider</option>
+              <option value="vodafone">Vodafone</option>
+              <option value="o2">O2</option>
+              <option value="ee">EE</option>
+              <option value="three">Three</option>
+              <option value="giffgaff">Giffgaff</option>
+              <option value="lebara">Lebara</option>
+              <option value="lyca">Lyca Mobile</option>
+              <option value="id-mobile">iD Mobile</option>
+              <option value="tesco">Tesco Mobile</option>
+            </select>
+          </div>
+
+          <div class="order-form__field">
+            <label for="previous-carrier">Previous mobile network provider</label>
+            <select id="previous-carrier" name="previous_carrier" required>
+              <option value="" disabled selected>Select your previous network provider</option>
+              <option value="vodafone">Vodafone</option>
+              <option value="o2">O2</option>
+              <option value="ee">EE</option>
+              <option value="three">Three</option>
+              <option value="giffgaff">Giffgaff</option>
+              <option value="lebara">Lebara</option>
+              <option value="lyca">Lyca Mobile</option>
+              <option value="id-mobile">iD Mobile</option>
+              <option value="tesco">Tesco Mobile</option>
+              <option value="other">Other</option>
+              <option value="none">No previous provider</option>
+            </select>
+          </div>
+
+          <div class="order-form__field">
+            <label for="usual-monthly-bill">How much do you usually pay for your monthly mobile bill?</label>
+            <div class="order-form__currency-wrap">
+              <span class="order-form__currency-prefix" aria-hidden="true">&pound;</span>
+              <input type="text" id="usual-monthly-bill" name="usual_monthly_bill_amount" required inputmode="decimal" placeholder="25.00" autocomplete="off">
+            </div>
+          </div>
+
+          <div class="order-form__field">
+            <label for="previous-mobile-number">Previous or current mobile number</label>
+            <input type="tel" id="previous-mobile-number" name="previous_or_current_mobile_number" required autocomplete="tel" placeholder="e.g. 07123 456789">
+          </div>
+        </fieldset>
+
+        <div class="order-form__actions">
+          <button type="submit" class="order-form__submit order-form__submit--blue" disabled>Continue</button>
+          <a href="index.html" class="order-form__cancel">Back to home</a>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <section class="footer-highlights">
+    <div class="footer-highlights__inner">
+      <div class="highlight">
+        <div class="highlight__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 3v4M16 3v4M4 10h16" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <p><strong>3 MONTHS UNLIMITED CALLS, TEXT &amp; DATA</strong><br>On all contracts when switched at UK Sim Deals</p>
+      </div>
+      <div class="highlight">
+        <div class="highlight__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10l-1 10H8L7 7z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 7V5a3 3 0 016 0v2" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <p><strong>NO HIDDEN COSTS</strong><br>No surprises, just honest deals</p>
+      </div>
+      <div class="highlight">
+        <div class="highlight__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="10" width="12" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10V8a4 4 0 018 0v2" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <p><strong>18 MONTHS MINIMUM CONTRACT</strong><br>On all SIM contracts</p>
+      </div>
+      <div class="highlight">
+        <div class="highlight__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v3a2 2 0 002 2h1l2-4H9l3-8a4 4 0 014 4v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </div>
+        <p><strong>UK BASED SUPPORT</strong><br>We're here to help when you need us</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p class="site-footer__brand">&copy; 2026 UKSIMDEAL. All rights reserved.</p>
+      <p class="site-footer__tagline">UK mobile contract switching &amp; SIM deals</p>
+      <nav class="site-footer__nav" aria-label="Legal information">
+        <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+        <span class="site-footer__sep" aria-hidden="true">&middot;</span>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var dropdown = document.querySelector('.site-nav__dropdown');
+      var toggle = document.querySelector('.site-nav__dropdown-toggle');
+      if (dropdown && toggle) {
+        toggle.addEventListener('click', function (e) {
+          e.stopPropagation();
+          var open = dropdown.classList.toggle('is-open');
+          toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        document.addEventListener('click', function () {
+          dropdown.classList.remove('is-open');
+          toggle.setAttribute('aria-expanded', 'false');
+        });
+        dropdown.querySelectorAll('.site-nav__menu a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            dropdown.classList.remove('is-open');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') {
+            dropdown.classList.remove('is-open');
+            toggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      var billInput = document.getElementById('usual-monthly-bill');
+      if (billInput) {
+        billInput.addEventListener('input', function () {
+          var value = billInput.value.replace(/[^\d.]/g, '');
+          var parts = value.split('.');
+          if (parts.length > 2) {
+            value = parts[0] + '.' + parts.slice(1).join('');
+          }
+          if (parts.length === 2 && parts[1].length > 2) {
+            value = parts[0] + '.' + parts[1].slice(0, 2);
+          }
+          billInput.value = value;
+        });
+      }
+
+    })();
+  </script>
+  <script src="form-flow.js?v=4"></script>
+</body>
+</html>

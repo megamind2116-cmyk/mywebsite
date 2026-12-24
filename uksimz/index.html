@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UK SIM Deals – Switch & Pay Half Price</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="site-header__bar">
+      <div class="site-header__inner">
+        <a href="index.html" class="site-logo" aria-label="UK SIM Deal – Home">
+          <img src="images/logo.jpeg" alt="UK SIM Deal" class="site-logo__img" width="1080" height="269" />
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="index.html" class="site-nav__link site-nav__link--active">Home</a>
+          <div class="site-nav__dropdown">
+            <button
+              type="button"
+              class="site-nav__link site-nav__dropdown-toggle"
+              aria-expanded="false"
+              aria-haspopup="true"
+              id="contract-plan-toggle"
+            >
+              Contract Plan
+              <span class="site-nav__chevron" aria-hidden="true"></span>
+            </button>
+            <ul class="site-nav__menu" aria-labelledby="contract-plan-toggle">
+              <li><a href="phone-sim-contract.html">Switch Current Phone &amp; SIM Contract</a></li>
+              <li><a href="sim-current-contract.html">Switch Current SIM Contract</a></li>
+              <li><a href="pay-as-you-go-contract.html">Switch Current Pay As You Go to Contract</a></li>
+              <li><a href="brand-new-sim.html">New SIM Contract</a></li>
+            </ul>
+          </div>
+          <a href="network-providers.html" class="site-nav__link">UK Network Providers</a>
+          <a href="switch-save.html" class="site-nav__cta">Switch &amp; Save</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-intro">
+    <div class="page-intro__inner">
+      <p class="page-intro__eyebrow">UKSIMDEAL &middot; Trusted UK Networks</p>
+      <h1 class="page-intro__title page-intro__title--animated">
+        <span class="page-intro__title-line">Switch &amp; Save on Your Current Contract Plan</span>
+        <span class="page-intro__highlight">Save Up To 50%</span>
+      </h1>
+      <div class="page-intro__rule" aria-hidden="true"></div>
+      <p class="page-intro__tagline">Switch your UK mobile contract today and enjoy <strong>3 months unlimited</strong> calls, texts and data — then keep saving every month on your phone and SIM plan.</p>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero__inner">
+      <div class="hero__promo-stack">
+        <div class="hero__promo-box hero__pic2-box">
+          <div class="hero__promo-image-wrap hero__pic2-image-wrap">
+            <img
+              src="images/pic2.jpeg"
+              alt="Switch your current phone and SIM contract and pay half price – save up to 50% on your monthly bill with UK network providers"
+              class="hero__promo-image"
+              width="1693"
+              height="929"
+              decoding="async"
+            >
+          </div>
+          <div class="hero__ribbon">
+            <span>WHATEVER YOU'RE PAYING, YOU PAY 50% LESS!</span>
+          </div>
+        </div>
+
+        <div class="hero__promo-box hero__pic4-box">
+          <div class="hero__promo-image-wrap hero__pic4-image-wrap">
+            <img
+              src="images/simcard1.jpeg"
+              alt="UK SIM Deals – only £10 a month, 3 months unlimited calls texts and data, all major UK network providers"
+              class="hero__promo-image"
+              width="1672"
+              height="941"
+              decoding="async"
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__deal-stack">
+        <div class="hero__deal-block" id="plan-phone-sim">
+          <article class="deal-card deal-card--blue hero-deal-card">
+            <header class="deal-card__header">CURRENT PHONE CONTRACT &amp; SIM CONTRACTS</header>
+            <div class="deal-card__body">
+              <p class="deal-card__label">SWITCH YOUR CURRENT CONTRACT AND PAY</p>
+              <p class="deal-card__price deal-card__price--blue">50% HALF<br>PRICE!</p>
+              <p class="deal-card__intro">Enjoy 3 months completely free, with unlimited data, calls and texts included.</p>
+              <ul class="deal-card__features deal-card__features--blue">
+                <li>50% Off Phone &mdash; Over or Under 18 Months remaining on your contract plan</li>
+                <li>&pound;10/Month SIM Plan</li>
+                <li>Unlimited Data, Calls &amp; Texts</li>
+              </ul>
+            </div>
+            <footer class="deal-card__footer deal-card__footer--blue">CANCEL SIM PLAN ANYTIME AFTER 18-MONTH MINIMUM TERM</footer>
+          </article>
+          <a href="phone-sim-contract.html" class="buy-box buy-box--blue">SWITCH NOW</a>
+        </div>
+
+        <div class="hero__deal-block" id="plan-sim-current">
+          <article class="deal-card deal-card--purple hero-deal-card">
+            <header class="deal-card__header">ONLY SIM CURRENT CONTRACT</header>
+            <div class="deal-card__body">
+              <p class="deal-card__label">CHANGE YOUR CURRENT SIM CONTRACT PLAN</p>
+              <p class="deal-card__price deal-card__price--purple">ONLY £10<br>PER MONTH</p>
+              <p class="deal-card__intro">Enjoy 3 months completely free, with unlimited data, calls and texts included.</p>
+              <ul class="deal-card__features deal-card__features--purple">
+                <li>Unlimited Data</li>
+                <li>Unlimited Calls</li>
+                <li>Unlimited Texts</li>
+              </ul>
+            </div>
+            <footer class="deal-card__footer deal-card__footer--blue">CANCEL SIM PLAN ANYTIME AFTER 18-MONTH MINIMUM TERM</footer>
+          </article>
+          <a href="sim-current-contract.html" class="buy-box buy-box--purple">SWITCH NOW</a>
+        </div>
+      </div>
+
+      <div class="hero__plans-row">
+        <div class="hero__plans-grid">
+          <div class="hero__deal-block" id="plan-payg">
+            <article class="deal-card deal-card--red hero-deal-card">
+              <header class="deal-card__header">SIM-ONLY CONTRACTS</header>
+              <div class="deal-card__body">
+                <p class="deal-card__label">SWITCH FROM PAY-AS-YOU-GO TO A CONTRACT</p>
+                <p class="deal-card__price deal-card__price--red">3 MONTHS<br>UNLIMITED EVERYTHING</p>
+                <p class="deal-card__intro">Enjoy 3 months completely free, with unlimited data, calls and texts included.</p>
+                <ul class="deal-card__features">
+                  <li>Unlimited Data</li>
+                  <li>Unlimited Calls</li>
+                  <li>Unlimited Texts</li>
+                </ul>
+              </div>
+              <footer class="deal-card__footer deal-card__footer--blue">CANCEL SIM PLAN ANYTIME AFTER 18-MONTH MINIMUM TERM</footer>
+            </article>
+            <a href="pay-as-you-go-contract.html" class="buy-box buy-box--red">SWITCH NOW</a>
+          </div>
+
+          <div class="hero__deal-block" id="plan-new-sim">
+            <article class="deal-card deal-card--green hero-deal-card">
+              <header class="deal-card__header">NEW SIM CONTRACT</header>
+              <div class="deal-card__body">
+                <p class="deal-card__label">GET A NEW CONTRACT TODAY</p>
+                <p class="deal-card__price deal-card__price--green">3 MONTHS<br>UNLIMITED EVERYTHING</p>
+                <p class="deal-card__intro">Enjoy 3 months completely free, with unlimited data, calls and texts included.</p>
+                <ul class="deal-card__features deal-card__features--green">
+                  <li>Unlimited Data</li>
+                  <li>Unlimited Calls</li>
+                  <li>Unlimited Texts</li>
+                </ul>
+              </div>
+              <footer class="deal-card__footer deal-card__footer--blue">CANCEL SIM PLAN ANYTIME AFTER 18-MONTH MINIMUM TERM</footer>
+            </article>
+            <a href="brand-new-sim.html" class="buy-box buy-box--green">SWITCH NOW</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits bar -->
+  <section class="benefits-bar">
+    <div class="benefits-bar__wrap">
+      <div class="benefits-bar__inner">
+        <article class="benefit-card">
+          <div class="benefit-card__icon benefit-card__icon--blue">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 9v4l2 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M12 5V3M16 6l1-1M8 6L7 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="benefit-card__title">Switch Today &amp; Start Saving</h3>
+          <p class="benefit-card__text">It's quick, easy &amp; worth it!</p>
+        </article>
+        <article class="benefit-card">
+          <div class="benefit-card__icon benefit-card__icon--red">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><text x="5" y="18" fill="currentColor" font-size="16" font-weight="800" font-family="Montserrat,sans-serif">£</text></svg>
+          </div>
+          <h3 class="benefit-card__title">Pay Half Price</h3>
+          <p class="benefit-card__text">50% off phone payments &mdash; over or under 18 months remaining on your contract plan</p>
+        </article>
+        <article class="benefit-card">
+          <div class="benefit-card__icon benefit-card__icon--purple">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 7l-4 4 4 4M7 7l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="benefit-card__title">Switch Easily</h3>
+          <p class="benefit-card__text">Change your contract quickly and easily</p>
+        </article>
+        <article class="benefit-card">
+          <div class="benefit-card__icon benefit-card__icon--green">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6l7-3z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="benefit-card__title">Trusted UK Networks</h3>
+          <p class="benefit-card__text">We work with the best in the UK</p>
+        </article>
+        <article class="benefit-card">
+          <div class="benefit-card__icon benefit-card__icon--orange">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11c0-2 1-4 3-5 2 3 2 6 0 9 2-1 3-3 3-5 0-3-2-5-4-6-1 2-2 4-2 7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="benefit-card__title">Reliable Service</h3>
+          <p class="benefit-card__text">Dedicated support when you need it</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="how-it-works">
+    <h2>HOW IT WORKS – IT'S SIMPLE!</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step__badge step__badge--blue">1</div>
+        <div class="step__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 15l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <p><strong>PICK YOUR DEAL</strong> – Choose the best option for you</p>
+      </div>
+      <span class="steps__arrow" aria-hidden="true">→</span>
+      <div class="step">
+        <div class="step__badge step__badge--red">2</div>
+        <div class="step__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 8h8M8 12h8M8 16h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <p><strong>SWITCH TODAY</strong> – We handle the switch for you</p>
+      </div>
+      <span class="steps__arrow" aria-hidden="true">→</span>
+      <div class="step">
+        <div class="step__badge step__badge--green">3</div>
+        <div class="step__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><text x="8" y="16" fill="currentColor" font-size="12" font-weight="800" font-family="Montserrat,sans-serif">£</text></svg>
+        </div>
+        <p><strong>START SAVING</strong> – Enjoy unlimited and start saving!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- UK Network Providers -->
+  <section class="network-providers-section" id="network-providers">
+    <div class="network-providers-section__inner">
+      <div class="sim-cards">
+        <div class="sim-cards__frame">
+          <div class="hero__trust sim-cards__trust sim-cards__trust--top">
+            <span class="trust-badge" aria-hidden="true">✓</span>
+            <span>WE WORK WITH UK LEADING NETWORK PROVIDERS</span>
+          </div>
+          <div class="sim-cards__inner">
+            <div class="sim-cards__carousel" id="sim-cards-carousel" aria-roledescription="carousel" aria-label="UK network provider SIM cards">
+              <div class="sim-cards__carousel-track">
+                <img
+                  src="images/sim-cards.png"
+                  alt="UK network provider SIM cards — Vodafone, O2, EE, Three, Lebara and iD mobile"
+                  class="sim-cards__image sim-cards__slide is-active"
+                  width="1024"
+                  height="309"
+                  decoding="async"
+                >
+                <img
+                  src="images/sim-providers-3.png"
+                  alt="Row of UK network provider SIM cards — EE, O2, Three, Vodafone, giffgaff, Lebara and iD mobile"
+                  class="sim-cards__image sim-cards__slide"
+                  width="1024"
+                  height="309"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <img
+                  src="images/sim-providers-4.png"
+                  alt="UK network provider SIM cards — EE, O2, Three, Vodafone, giffgaff and Lebara"
+                  class="sim-cards__image sim-cards__slide"
+                  width="1024"
+                  height="309"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </div>
+              <div class="sim-cards__dots" role="tablist" aria-label="Choose SIM card image"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer highlights -->
+  <section class="footer-highlights">
+    <div class="footer-highlights__inner">
+      <div class="highlight">
+        <div class="highlight__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 3v4M16 3v4M4 10h16" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <p><strong>3 MONTHS UNLIMITED CALLS, TEXT &amp; DATA</strong><br>On all contracts when switched at UK Sim Deals</p>
+      </div>
+      <div class="highlight">
+        <div class="highlight__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10l-1 10H8L7 7z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 7V5a3 3 0 016 0v2" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <p><strong>NO HIDDEN COSTS</strong><br>No surprises, just honest deals</p>
+      </div>
+      <div class="highlight">
+        <div class="highlight__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="10" width="12" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10V8a4 4 0 018 0v2" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <p><strong>18 MONTHS MINIMUM CONTRACT</strong><br>On all SIM contracts</p>
+      </div>
+      <div class="highlight">
+        <div class="highlight__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v3a2 2 0 002 2h1l2-4H9l3-8a4 4 0 014 4v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </div>
+        <p><strong>UK BASED SUPPORT</strong><br>We're here to help when you need us</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p class="site-footer__brand">&copy; 2026 UKSIMDEAL. All rights reserved.</p>
+      <p class="site-footer__tagline">UK mobile contract switching &amp; SIM deals</p>
+      <nav class="site-footer__nav" aria-label="Legal information">
+        <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+        <span class="site-footer__sep" aria-hidden="true">&middot;</span>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var dropdown = document.querySelector('.site-nav__dropdown');
+      var toggle = document.querySelector('.site-nav__dropdown-toggle');
+      if (!dropdown || !toggle) return;
+
+      toggle.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var open = dropdown.classList.toggle('is-open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+
+      document.addEventListener('click', function () {
+        dropdown.classList.remove('is-open');
+        toggle.setAttribute('aria-expanded', 'false');
+      });
+
+      dropdown.querySelectorAll('.site-nav__menu a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          dropdown.classList.remove('is-open');
+          toggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          dropdown.classList.remove('is-open');
+          toggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+    })();
+
+    (function () {
+      var carousel = document.getElementById('sim-cards-carousel');
+      if (!carousel) return;
+
+      var slides = carousel.querySelectorAll('.sim-cards__slide');
+      var dotsContainer = carousel.querySelector('.sim-cards__dots');
+      var current = 0;
+      var total = slides.length;
+
+      if (dotsContainer && total > 0) {
+        slides.forEach(function (_, i) {
+          var dot = document.createElement('button');
+          dot.type = 'button';
+          dot.className = 'sim-cards__dot' + (i === 0 ? ' is-active' : '');
+          dot.setAttribute('role', 'tab');
+          dot.setAttribute('aria-selected', i === 0 ? 'true' : 'false');
+          dot.setAttribute('aria-label', 'Slide ' + (i + 1) + ' of ' + total);
+          dot.setAttribute('data-slide', String(i));
+          dotsContainer.appendChild(dot);
+        });
+      }
+
+      var dots = carousel.querySelectorAll('.sim-cards__dot');
+      var timer = null;
+      var interval = 5000;
+      var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function goTo(index) {
+        current = (index + slides.length) % slides.length;
+        slides.forEach(function (slide, i) {
+          slide.classList.toggle('is-active', i === current);
+        });
+        dots.forEach(function (dot, i) {
+          var active = i === current;
+          dot.classList.toggle('is-active', active);
+          dot.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+      }
+
+      function next() {
+        goTo(current + 1);
+      }
+
+      function startAutoplay() {
+        if (reducedMotion || slides.length < 2) return;
+        stopAutoplay();
+        timer = window.setInterval(next, interval);
+      }
+
+      function stopAutoplay() {
+        if (timer) {
+          window.clearInterval(timer);
+          timer = null;
+        }
+      }
+
+      dots.forEach(function (dot) {
+        dot.addEventListener('click', function () {
+          var index = parseInt(dot.getAttribute('data-slide'), 10);
+          goTo(index);
+          startAutoplay();
+        });
+      });
+
+      goTo(0);
+      startAutoplay();
+    })();
+  </script>
+</body>
+</html>

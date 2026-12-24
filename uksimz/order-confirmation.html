@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Application Received – UKSIMDEALS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="site-header__bar">
+      <div class="site-header__inner">
+        <a href="index.html" class="site-logo" aria-label="UK SIM Deal – Home">
+          <img src="images/logo.jpeg" alt="UK SIM Deal" class="site-logo__img" width="1080" height="269" />
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="index.html" class="site-nav__link">Home</a>
+          <div class="site-nav__dropdown">
+            <button type="button" class="site-nav__link site-nav__dropdown-toggle" aria-expanded="false" aria-haspopup="true" id="contract-plan-toggle">
+              Contract Plan
+              <span class="site-nav__chevron" aria-hidden="true"></span>
+            </button>
+            <ul class="site-nav__menu" aria-labelledby="contract-plan-toggle">
+              <li><a href="phone-sim-contract.html">Switch Current Phone &amp; SIM Contract</a></li>
+              <li><a href="sim-current-contract.html">Switch Current SIM Contract</a></li>
+              <li><a href="pay-as-you-go-contract.html">Switch Current Pay As You Go to Contract</a></li>
+              <li><a href="brand-new-sim.html">New SIM Contract</a></li>
+            </ul>
+          </div>
+          <a href="network-providers.html" class="site-nav__link">UK Network Providers</a>
+          <a href="switch-save.html" class="site-nav__cta">Switch &amp; Save</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="confirmation-page" id="confirmation-main">
+    <div class="confirmation-page__hero" id="confirmation-hero">
+      <div class="confirmation-page__hero-inner">
+        <div class="confirmation-page__icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none">
+            <circle cx="32" cy="32" r="30" stroke="currentColor" stroke-width="3"/>
+            <path d="M20 33l8 8 16-18" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <p class="confirmation-page__eyebrow">Application submitted successfully</p>
+        <h1>Your Contract Plan Is Being Processed</h1>
+        <p class="confirmation-page__lead">
+          Thank you for completing your application with UKSIMDEALS. We have received your details and payment information securely. Our team is now reviewing your submission.
+        </p>
+      </div>
+    </div>
+
+    <div class="confirmation-page__content">
+      <div class="confirmation-summary">
+        <div class="confirmation-summary__row">
+          <span class="confirmation-summary__label">Reference number</span>
+          <strong class="confirmation-summary__value" id="confirmation-ref">—</strong>
+        </div>
+        <div class="confirmation-summary__row">
+          <span class="confirmation-summary__label">Contract plan</span>
+          <strong class="confirmation-summary__value" id="confirmation-plan">—</strong>
+        </div>
+        <div class="confirmation-summary__row">
+          <span class="confirmation-summary__label">Submitted</span>
+          <strong class="confirmation-summary__value" id="confirmation-date">—</strong>
+        </div>
+        <div class="confirmation-summary__highlight">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.75"/>
+            <path d="M12 8v5M12 16h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <p>
+            <strong>Estimated processing time: 24–48 hours</strong><br>
+            Most applications are reviewed within one to two working days. You will be contacted if we require any further information.
+          </p>
+        </div>
+      </div>
+
+      <section class="confirmation-timeline" aria-labelledby="timeline-heading">
+        <h2 id="timeline-heading">What Happens Next</h2>
+        <ol class="confirmation-timeline__list">
+          <li class="confirmation-timeline__item confirmation-timeline__item--done">
+            <span class="confirmation-timeline__step">1</span>
+            <div>
+              <h3>Application received</h3>
+              <p>Your form and payment details have been securely submitted to our processing team.</p>
+            </div>
+          </li>
+          <li class="confirmation-timeline__item confirmation-timeline__item--active">
+            <span class="confirmation-timeline__step">2</span>
+            <div>
+              <h3>Under review</h3>
+              <p>We verify your information, check eligibility, and prepare your contract switch or new SIM activation.</p>
+            </div>
+          </li>
+          <li class="confirmation-timeline__item">
+            <span class="confirmation-timeline__step">3</span>
+            <div>
+              <h3>Confirmation &amp; activation</h3>
+              <p id="confirmation-billing-timeline">Once approved, you will receive confirmation and details about your 3-month free period and ongoing billing after the trial ends.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="confirmation-details" aria-labelledby="details-heading">
+        <h2 id="details-heading">Important Information</h2>
+        <ul class="confirmation-details__list">
+          <li>Please keep your reference number safe — you may need it if you contact our support team.</li>
+          <li>No further action is required from you at this stage unless we contact you directly.</li>
+          <li>Your first three months include unlimited data, calls, and texts as stated in your selected plan.</li>
+          <li id="confirmation-billing-detail">After the free trial period, billing will begin as agreed when you saved your payment method.</li>
+          <li>All contracts are subject to an 18-month minimum term unless otherwise stated in your plan terms.</li>
+          <li>If you have questions about your application, our UK-based support team is available to assist you.</li>
+        </ul>
+      </section>
+
+      <div class="confirmation-page__actions">
+        <a href="index.html" class="confirmation-page__btn confirmation-page__btn--primary">Return to Home</a>
+        <a href="network-providers.html" class="confirmation-page__btn confirmation-page__btn--secondary">View UK Network Providers</a>
+      </div>
+    </div>
+  </main>
+
+  <section class="footer-highlights">
+    <div class="footer-highlights__inner">
+      <div class="highlight">
+        <div class="highlight__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 3v4M16 3v4M4 10h16" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <p><strong>3 MONTHS UNLIMITED CALLS, TEXT &amp; DATA</strong><br>On all contracts when switched at UK Sim Deals</p>
+      </div>
+      <div class="highlight">
+        <div class="highlight__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10l-1 10H8L7 7z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 7V5a3 3 0 016 0v2" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <p><strong>NO HIDDEN COSTS</strong><br>No surprises, just honest deals</p>
+      </div>
+      <div class="highlight">
+        <div class="highlight__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="10" width="12" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10V8a4 4 0 018 0v2" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <p><strong>18 MONTHS MINIMUM CONTRACT</strong><br>On all SIM contracts</p>
+      </div>
+      <div class="highlight">
+        <div class="highlight__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v3a2 2 0 002 2h1l2-4H9l3-8a4 4 0 014 4v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </div>
+        <p><strong>UK BASED SUPPORT</strong><br>We're here to help when you need us</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p class="site-footer__brand">&copy; 2026 UKSIMDEAL. All rights reserved.</p>
+      <p class="site-footer__tagline">UK mobile contract switching &amp; SIM deals</p>
+      <nav class="site-footer__nav" aria-label="Legal information">
+        <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+        <span class="site-footer__sep" aria-hidden="true">&middot;</span>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var dropdown = document.querySelector('.site-nav__dropdown');
+      var toggle = document.querySelector('.site-nav__dropdown-toggle');
+      if (dropdown && toggle) {
+        toggle.addEventListener('click', function (e) {
+          e.stopPropagation();
+          var open = dropdown.classList.toggle('is-open');
+          toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        document.addEventListener('click', function () {
+          dropdown.classList.remove('is-open');
+          toggle.setAttribute('aria-expanded', 'false');
+        });
+        dropdown.querySelectorAll('.site-nav__menu a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            dropdown.classList.remove('is-open');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') {
+            dropdown.classList.remove('is-open');
+            toggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      var plans = {
+        'phone-sim': {
+          label: 'Phone & SIM Contract',
+          theme: 'blue'
+        },
+        'payg': {
+          label: 'Pay As You Go to Contract',
+          theme: 'blue'
+        },
+        'sim-current': {
+          label: 'Only SIM Current Contract',
+          theme: 'blue'
+        },
+        'new-sim': {
+          label: 'New SIM Contract',
+          theme: 'blue'
+        }
+      };
+
+      var raw = sessionStorage.getItem('uksimz_confirmation');
+      var data = null;
+      try {
+        data = raw ? JSON.parse(raw) : null;
+      } catch (err) {
+        data = null;
+      }
+
+      if (!data || !data.plan || !plans[data.plan]) {
+        window.location.replace('index.html');
+        return;
+      }
+
+      var plan = plans[data.plan];
+      var main = document.getElementById('confirmation-main');
+      var hero = document.getElementById('confirmation-hero');
+      if (main) {
+        main.classList.add('confirmation-page--' + plan.theme);
+      }
+      if (hero) {
+        hero.classList.add('confirmation-page__hero--' + plan.theme);
+      }
+
+      var refEl = document.getElementById('confirmation-ref');
+      var planEl = document.getElementById('confirmation-plan');
+      var dateEl = document.getElementById('confirmation-date');
+
+      if (refEl) {
+        refEl.textContent = data.ref || '—';
+      }
+      if (planEl) {
+        planEl.textContent = plan.label;
+      }
+      if (dateEl && data.submittedAt) {
+        var submitted = new Date(data.submittedAt);
+        dateEl.textContent = submitted.toLocaleString('en-GB', {
+          day: 'numeric',
+          month: 'long',
+          year: 'numeric',
+          hour: '2-digit',
+          minute: '2-digit'
+        });
+      }
+
+      var billingTimeline = document.getElementById('confirmation-billing-timeline');
+      var billingDetail = document.getElementById('confirmation-billing-detail');
+      var billingCopy = {
+        'phone-sim': {
+          timeline: 'Once approved, you will receive confirmation and details about your 3-month free period. After the trial, billing will be &pound;10/month for your SIM (18-month minimum) plus 50% off your phone payment every month &mdash; over or under 18 months remaining on your contract plan.',
+          detail: 'After the free trial period, your &pound;10/month SIM charge and 50% off phone payment (over or under 18 months remaining on your contract plan) will begin as agreed when you saved your payment method.'
+        },
+        'payg': {
+          timeline: 'Once approved, you will receive confirmation and details about your 3-month free period and ongoing &pound;10/month billing after the trial ends.',
+          detail: 'After the free trial period, billing of &pound;10 per month will begin as agreed when you saved your payment method.'
+        },
+        'sim-current': {
+          timeline: 'Once approved, you will receive confirmation and details about your 3-month free period and ongoing &pound;10/month billing after the trial ends.',
+          detail: 'After the free trial period, billing of &pound;10 per month will begin as agreed when you saved your payment method.'
+        },
+        'new-sim': {
+          timeline: 'Once approved, you will receive confirmation and details about your 3-month free period and ongoing &pound;10/month billing after the trial ends.',
+          detail: 'After the free trial period, billing of &pound;10 per month will begin as agreed when you saved your payment method.'
+        }
+      };
+      var billing = billingCopy[data.plan];
+      if (billing) {
+        if (billingTimeline) billingTimeline.innerHTML = billing.timeline;
+        if (billingDetail) billingDetail.innerHTML = billing.detail;
+      }
+    })();
+  </script>
+</body>
+</html>
